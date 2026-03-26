@@ -1,5 +1,7 @@
 # Thor Resume Site
 
+![Thor Resume Site Preview](./docs/site-preview.png)
+
 这是一个用于个人品牌展示的简历网站项目，主角是 `Thor`，定位是一位产品经理。
 
 它不只是一个普通的 landing page，而是一个带有作品案例、职业经历、能力展示和留言能力的个人站点。
